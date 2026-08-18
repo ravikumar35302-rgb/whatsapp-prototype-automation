@@ -17,7 +17,7 @@ A prototype automation project for WhatsApp workflows and messaging tasks.
 
 ### 1. Clone the repository
 ```bash
-git clone <repository-url>
+git clone https://github.com/ravikumar35302-rgb/whatsapp-prototype-automation.git
 cd "whatsapp protype automation"
 ```
 
